@@ -1,10 +1,17 @@
 {
   "app_name": "GSRP Rules Finder",
-  "latest_version": "1.0.3",
-  "released_at": "2026-12-18 18:54:54",
-  "package_url": "https://github.com/Yuhimuro/gsrp-rules-finder-updates/releases/download/v1.0.3/gsrp-update-1.0.3.zip",
-  "sha256": "fe8912794f5115b1b0feeee59bf28b785d37652215d2779be9482e58552d6278",
+  "latest_version": "1.0.4",
+  "released_at": "2026-12-18 23:11:23",
+  "package_url": "https://github.com/Yuhimuro/gsrp-rules-finder-updates/releases/download/v1.0.4/gsrp-update-1.0.4.zip",
+  "sha256": "0f252a5fe3e195acf1c79947b4406f274f71a67e37d76f0c29a9eccb8c767f9a",
   "posts": [
+    {
+      "id": "release:1.0.4:1797628283",
+      "version": "1.0.4",
+      "date": "2026-12-18 23:11:23",
+      "title": "Обновление 1.0.4 — Фикс автообновления и новые ИИ",
+      "text": "• Исправлены ошибки Python DLL / PyInstaller при самообновлении .exe у игроков\n• Облегчённый .exe (убраны лишние модули, быстрее скачивается и запускается)\n• Добавлены провайдеры Claude, Grok, OpenAI, DeepSeek, Mistral + кнопка 🔄 списка моделей\n• Локальные модели Ollama теперь скачиваются в папку ai_models рядом с программой + кнопка удаления\n• Чистое окно проверки подключения ИИ и обновлённый README.md"
+    },
     {
       "id": "release:1.0.3:1797612894",
       "version": "1.0.3",
