@@ -1,0 +1,16 @@
+{
+  "app_name": "GSRP Rules Finder",
+  "latest_version": "1.0.0",
+  "released_at": "2026-12-18 18:30:46",
+  "package_url": "https://github.com/Yuhimuro/gsrp-rules-finder-updates/releases/download/v1.0.0/gsrp-update-1.0.0.zip",
+  "sha256": "b262bbb53bc080b50369f4bfc18242bac020f2e1125517d41f2c61f760df19c0",
+  "posts": [
+    {
+      "id": "release:1.0.0:1797611446",
+      "version": "1.0.0",
+      "date": "2026-12-18 18:30:46",
+      "title": "Релиз 1.0.0 — GSRP Rules Finder",
+      "text": "• Поиск по всем правилам, уставам и законам GSRP (Строгий и По контексту + ИИ-чат)\n• Захват вопросов с микрофона и из наушников (Discord)\n• Локальный безлимитный ИИ (Ollama) прямо в настройках\n• Защищённая .exe-сборка и автообновления внутри программы"
+    }
+  ]
+}
