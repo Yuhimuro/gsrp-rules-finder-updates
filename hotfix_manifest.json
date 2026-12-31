@@ -1,7 +1,7 @@
 {
-  "hotfix_id": "20261231_154812",
+  "hotfix_id": "20261231_155859",
   "base_version": "1.0.2",
   "exe_url": "https://github.com/Yuhimuro/gsrp-rules-finder-updates/releases/download/hotfix/gsrp-hotfix.zip",
-  "sha256": "9553b1c228f57cfcac8234044271f445f9d381541946a3ced0c87477a8b7cf90",
+  "sha256": "05a12f22af62c52e1c6f3be79d7d36a5c3961a8981a9c5e8b9223a0d6873a77c",
   "silent": true
 }
