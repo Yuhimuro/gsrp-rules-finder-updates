@@ -1,6 +1,6 @@
 # GSRP Rules Finder
 
-Официальный дистрибутив **GSRP Rules Finder** (без открытых исходников).
+Официальный дистрибутив **GSRP Rules Finder**.
 
 ## Как установить игроку
 1. Перейдите в раздел **[Releases](https://github.com/Yuhimuro/gsrp-rules-finder-updates/releases)**.
